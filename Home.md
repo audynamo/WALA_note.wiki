@@ -1,7 +1,7 @@
 1. 
-    cache = new AnalysisCacheImpl(); -> this(new DefaultIRFactory()) IRFactory<IMethod>
+>    cache = new AnalysisCacheImpl(); -> this(new DefaultIRFactory()) IRFactory<IMethod>
 2. 
-    scope = AnalysisScopeReader.readJavaScope(TestConstants.WALA_TESTDATA, (new FileProvider()).getFile(CallGraphTestUtil.REGRESSION_EXCLUSIONS), NullPointerExceptionInterTest.class.getClassLoader());
+>    scope = AnalysisScopeReader.readJavaScope(TestConstants.WALA_TESTDATA, (new FileProvider()).getFile(CallGraphTestUtil.REGRESSION_EXCLUSIONS), NullPointerExceptionInterTest.class.getClassLoader());
 3. ClassLoaderFactory factory = new ClassLoaderFactoryImpl(scope.getExclusions());
 4. cha = ClassHierarchyFactory.make(scope, factory);
 5. Iterable<Entrypoint> entrypoints = com.ibm.wala.ipa.callgraph.impl.Util.makeMainEntrypoints(scope, cha, "Lcfg/exc/inter/CallFieldAccess");
